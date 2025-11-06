@@ -1,0 +1,19 @@
+/* #navbarNav{justify-content: end;} */
+#superHero{background-color: black;
+height: 26rem;
+color: white;}
+#superHero div{
+    position: relative;
+    left: -33rem;
+    top:10rem;
+    font-size: 20px;
+}
+#superHero div h5{position: relative;
+left: 4rem;
+top: -3rem;
+font-size: 50px;}
+
+#superHero div a{text-decoration: none;
+background-color: gray;
+;}
+
